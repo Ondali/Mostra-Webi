@@ -1,0 +1,29 @@
+.placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  color: rgba(94, 199, 148, 0.55);
+  font-size: 0.7rem;
+  letter-spacing: 0.04em;
+  text-align: center;
+  padding: 1rem;
+  overflow: hidden;
+  background:
+    radial-gradient(120% 90% at 20% 0%, rgba(76, 180, 131, 0.16), transparent 60%),
+    linear-gradient(135deg, #12181a, #0b0e0f);
+  background-image:
+    linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px),
+    radial-gradient(120% 90% at 20% 0%, rgba(76, 180, 131, 0.16), transparent 60%),
+    linear-gradient(135deg, #12181a, #0b0e0f);
+  background-size: 32px 32px, 32px 32px, auto, auto;
+}
+.placeholder span {
+  max-width: 90%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
